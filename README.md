@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Frame-712.jpg" width="1080" alt="John Rey Sasi" />
+  <img src="john-cover.jpg" width="1080" alt="John Rey Sasi" />
 </p>
 
 <h1 align="center">John Rey Sasi</h1>
