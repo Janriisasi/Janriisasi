@@ -122,12 +122,13 @@ Have a project, an opportunity, or a question? The fastest way is my [contact pa
 
 ---
 
-## 📊 GitHub Stats
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=Janriisasi&theme=transparent&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Janriisasi&theme=transparent&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Janriisasi&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Janriisasi&theme=transparent&hide_border=false&include_all_commits=false&count_private=false" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Janriisasi&theme=transparent&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top languages" />
-</p>
-<p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Janriisasi&theme=transparent&hide_border=false" alt="GitHub streak" />
-</p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+
+---
+[![](https://visitcount.itsvg.in/api?id=Janriisasi&icon=0&color=3)](https://visitcount.itsvg.in)
